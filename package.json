@@ -1,0 +1,9 @@
+{
+  "name": "bikinbaju-id",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website BikinBaju.id dengan frontend Vercel dan backend Google Apps Script",
+  "engines": {
+    "node": ">=20"
+  }
+}

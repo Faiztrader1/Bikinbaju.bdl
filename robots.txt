@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bikinbajudbl.vercel.app/sitemap.xml
+Sitemap: https://bikinbajubdl.vercel.app/sitemap.xml
